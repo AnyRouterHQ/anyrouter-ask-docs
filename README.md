@@ -3,7 +3,7 @@
 > Answers from your files and shows the page it used.
 
 A small app that reads your PDFs and text files, answers questions through
-[AnyRouter](https://anyrouter.dev), and shows which page each answer came from.
+[AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=anyrouter-ask-docs), and shows which page each answer came from.
 
 ```
 How many leave days do new staff get?
